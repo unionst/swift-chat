@@ -28,8 +28,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "UnionChatBinary",
-            url: "https://github.com/unionst/swift-chat/releases/download/1.3.0/UnionChat.xcframework.zip",
-            checksum: "edc4be5d6f6ad96f3271c7631e677960651775c8f6e84735cd5ddc93fea895ef"
+            url: "https://github.com/unionst/swift-chat/releases/download/1.4.0/UnionChat.xcframework.zip",
+            checksum: "90aa278011f23c25b86e6cb78d3660b335e52fc8a5b17eb9f1ce65a2bb9b296b"
         )
     ]
 )

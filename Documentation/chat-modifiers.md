@@ -86,6 +86,7 @@ Here the plus opens a grid of sources and the smiley opens the stickers. A bar c
 | `chatHapticsDisabled(_:)` | Turns off the tap on incoming messages |
 | `chatPaginationAnimated(_:)` | Whether bubbles animate during rapid bursts of messages |
 | `chatSendFlightDriver(_:)` | What moves a sent bubble from the input bar to its row: `.displayLink` (default) draws it on the main thread every refresh, `.renderServer` hands the same curve to Core Animation when the flight starts, so the bubble keeps moving while the app is busy with the send |
+| `chatRowsRestWhileScrolling(_:)` | Rows stop reading their place on screen while the transcript scrolls, except while a sent bubble is flying to its row, so a long scroll or a dragged keyboard lays out far fewer rows each frame. Off by default. With it on, a gradient bubble fill follows the screen during a navigation transition. |
 
 ### Bubble shape
 

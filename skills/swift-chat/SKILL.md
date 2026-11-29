@@ -136,6 +136,7 @@ Attachments: `MessageMedia.image(url:width:height:blurhash:)` and `MessageMedia.
 | `chatInputBarTint(_:)` | Translucent tint over the input bar's glass |
 | `chatHapticsDisabled(_:)` | No tap on incoming messages |
 | `chatPaginationAnimated(_:)` | Animate bubbles during rapid bursts |
+| `chatRowsRestWhileScrolling(_:)` | Rows stop tracking their screen position while the transcript scrolls, so scrolling and keyboard drags lay out far fewer rows. Off by default |
 
 ## Assistant style, for AI threads
 
